@@ -1,0 +1,16 @@
+name: Supabase Keepalive
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ping Supabase
+        run: |
+          curl -f "https://mhokdacsmdmvgkxftwch.supabase.co/rest/v1/location_statistics?select=id&limit=1" \
+            -H "apikey: ${{ secrets.SUPABASE_KEY }}"
