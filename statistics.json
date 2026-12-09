@@ -1,4 +1,498 @@
 {
-  "updated_at": null,
-  "locations": {}
+  "locations": {
+    "Cles": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 3,
+        "scans": 3,
+        "top_codes": [
+          {
+            "code": "QRFKSFBQ",
+            "location": "Sacello di Fatima, Via Marco da Cles, Pez, Maiano, Cles, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
+            "scans": 2
+          },
+          {
+            "code": "QRWGTD5S",
+            "location": "Chiesa di Santa Maria Assunta, Via Cristoforo Madruzzo, Pez, Maiano, Cles, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Coredo": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 5,
+        "scans": 28,
+        "top_codes": [
+          {
+            "code": "QRRUPYVZ",
+            "location": "23, Via Guido Moncher, Coredo, Predaia, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38012, Italy",
+            "scans": 3
+          },
+          {
+            "code": "QR0OTTDN",
+            "location": "Via al Santuario, Tavon, Predaia, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
+            "scans": 2
+          },
+          {
+            "code": "QR1NSLHO",
+            "location": "7, Via San Romedio, Coredo, Predaia, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38012, Italy",
+            "scans": 2
+          },
+          {
+            "code": "QR3GDG9H",
+            "location": "Municipio, Via Monsignor E. Tonidandel, Coredo, Predaia, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
+            "scans": 2
+          },
+          {
+            "code": "QR3JPRXH",
+            "location": "Via a Senda, Coredo, Predaia, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
+            "scans": 2
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Fai della Paganella": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 1,
+        "scans": 2,
+        "top_codes": [
+          {
+            "code": "QRF613JW",
+            "location": "Piazza San Rocco, Cortalta, Fai della Paganella, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRI1BW81",
+            "location": "Via al Dos Ciastel, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 15,
+        "scans": 76,
+        "top_codes": [
+          {
+            "code": "QRWB55JA",
+            "location": "chiesa di San Nicolò, Piazza Italia Unita, Cortalta, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 9
+          },
+          {
+            "code": "QRKWZPUE",
+            "location": "Via al Belvedere, Cortalta, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 8
+          },
+          {
+            "code": "QRED0HRJ",
+            "location": "Via dei Molini, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 7
+          },
+          {
+            "code": "QRPZYANX",
+            "location": "Via Cesare Battisti, Cortalta, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 7
+          },
+          {
+            "code": "QRI1BW81",
+            "location": "Via al Dos Ciastel, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 6
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Foresta di Gutturu Mannu": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Lago dei Caprioli": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 3,
+        "scans": 3,
+        "top_codes": [
+          {
+            "code": "QR1NXYGS",
+            "location": "Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 2
+          },
+          {
+            "code": "QRR94DAH",
+            "location": "Sentiero del macereto, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38020, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 11,
+        "scans": 30,
+        "top_codes": [
+          {
+            "code": "QRR94DAH",
+            "location": "Sentiero del macereto, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38020, Italy",
+            "scans": 9
+          },
+          {
+            "code": "QR1NXYGS",
+            "location": "Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QR6P32AU",
+            "location": "Chalet Ristorante Lago dei Caprioli, 53, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38020, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QRYSLK3M",
+            "location": "Sentiero del macereto, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38020, Italy",
+            "scans": 3
+          },
+          {
+            "code": "QR36NEDL",
+            "location": "Sentiero delle coste, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 2
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Madonna di Campiglio": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 5,
+        "scans": 50,
+        "top_codes": [
+          {
+            "code": "QRQQPPAU",
+            "location": "11, Via Vallesinella, Palù, Tre Ville, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38095, Italy",
+            "scans": 5
+          },
+          {
+            "code": "QRWGCBTX",
+            "location": "Skate Park Madonna di Campiglio, Via Monte Spinale, Palù, Tre Ville, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38095, Italy",
+            "scans": 5
+          },
+          {
+            "code": "QR2LWONY",
+            "location": "Parcheggio Spinale, Via Monte Spinale, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QRLIPDCT",
+            "location": "Piazza Sissi, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QRXCGWF8",
+            "location": "Via Campanile Basso, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 4
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Malé": {
+      "week": {
+        "users": 1,
+        "scans": 1,
+        "top_codes": [
+          {
+            "code": "QRH05DLM",
+            "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 2,
+        "scans": 2,
+        "top_codes": [
+          {
+            "code": "QRH05DLM",
+            "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRP34PTF",
+            "location": "Ciclovia della Val di Sole, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 12,
+        "scans": 76,
+        "top_codes": [
+          {
+            "code": "QRP34PTF",
+            "location": "Ciclovia della Val di Sole, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 10
+          },
+          {
+            "code": "QRH05DLM",
+            "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 9
+          },
+          {
+            "code": "QRTQNKRR",
+            "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 9
+          },
+          {
+            "code": "QRI0KAW7",
+            "location": "Località Molini, S. Biagio, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 8
+          },
+          {
+            "code": "QRJVJ7UX",
+            "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
+            "scans": 8
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Molveno": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 1,
+        "scans": 2,
+        "top_codes": [
+          {
+            "code": "QR5KEZBO",
+            "location": "Via Nazionale, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38018, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRMQODS8",
+            "location": "Lungo lago, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 23,
+        "scans": 90,
+        "top_codes": [
+          {
+            "code": "QR1UO6NI",
+            "location": "Tavoli e panchine, Via Lungolago, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 12
+          },
+          {
+            "code": "QR5KEZBO",
+            "location": "Via Nazionale, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38018, Italy",
+            "scans": 10
+          },
+          {
+            "code": "QRAXOA64",
+            "location": "1, Piazza Guglielmo Marconi, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38018, Italy",
+            "scans": 10
+          },
+          {
+            "code": "QRMQODS8",
+            "location": "Lungo lago, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
+            "scans": 10
+          },
+          {
+            "code": "QRONOU37",
+            "location": "Acquapark Molveno, 17, Via Lungolago, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38018, Italy",
+            "scans": 9
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    },
+    "Patascoss": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": [],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "month": {
+        "users": 1,
+        "scans": 3,
+        "top_codes": [
+          {
+            "code": "QR2N3XBU",
+            "location": "Miramonte, Strada Statale 239 di Campiglio, Colarin, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRAAAGTO",
+            "location": "Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRCVXQNW",
+            "location": "Rifugio Patascoss, Strada Statale 239 di Campiglio, Colarin, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 1
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      },
+      "year": {
+        "users": 7,
+        "scans": 27,
+        "top_codes": [
+          {
+            "code": "QREKE7RG",
+            "location": "Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 5
+          },
+          {
+            "code": "QRAAAGTO",
+            "location": "Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QRCVXQNW",
+            "location": "Rifugio Patascoss, Strada Statale 239 di Campiglio, Colarin, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QRQJFKYC",
+            "location": "Sentiero Bolognini, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 4
+          },
+          {
+            "code": "QR2N3XBU",
+            "location": "Miramonte, Strada Statale 239 di Campiglio, Colarin, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
+            "scans": 3
+          }
+        ],
+        "nationalities": {
+          "Italia": 100
+        }
+      }
+    }
+  },
+  "updated_at": "2026-12-09T09:57:59.873Z"
 }
