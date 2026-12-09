@@ -4,18 +4,12 @@
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "year": {
         "users": 3,
@@ -31,28 +25,19 @@
             "location": "Chiesa di Santa Maria Assunta, Via Cristoforo Madruzzo, Pez, Maiano, Cles, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Coredo": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "year": {
         "users": 5,
@@ -83,20 +68,14 @@
             "location": "Via a Senda, Coredo, Predaia, Comunità della Val di Non, Trento, Trentino – Alto Adige/Südtirol, 38028, Italy",
             "scans": 2
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Fai della Paganella": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 1,
@@ -112,10 +91,7 @@
             "location": "Via al Dos Ciastel, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       },
       "year": {
         "users": 15,
@@ -146,46 +122,31 @@
             "location": "Via al Dos Ciastel, Fai della Paganella, Comunità della Paganella, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
             "scans": 6
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Foresta di Gutturu Mannu": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "year": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       }
     },
     "Lago dei Caprioli": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 3,
@@ -201,10 +162,7 @@
             "location": "Sentiero del macereto, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38020, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       },
       "year": {
         "users": 11,
@@ -235,28 +193,19 @@
             "location": "Sentiero delle coste, Fazzon, Pellizzano, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
             "scans": 2
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Madonna di Campiglio": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "year": {
         "users": 5,
@@ -287,10 +236,7 @@
             "location": "Via Campanile Basso, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
             "scans": 4
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Malé": {
@@ -303,10 +249,7 @@
             "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       },
       "month": {
         "users": 2,
@@ -322,10 +265,7 @@
             "location": "Ciclovia della Val di Sole, Molini, Malé, Comunità della Valle di Sole, Provincia di Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       },
       "year": {
         "users": 12,
@@ -356,20 +296,14 @@
             "location": "Località Molini, Molini, Malé, Comunità della Valle di Sole, Trento, Trentino – Alto Adige/Südtirol, 38027, Italy",
             "scans": 8
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Molveno": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 1,
@@ -385,10 +319,7 @@
             "location": "Lungo lago, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38010, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       },
       "year": {
         "users": 23,
@@ -419,20 +350,14 @@
             "location": "Acquapark Molveno, 17, Via Lungolago, Molveno, Comunità della Paganella, Trento, Trentino – Alto Adige/Südtirol, 38018, Italy",
             "scans": 9
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       }
     },
     "Patascoss": {
       "week": {
         "users": 0,
         "scans": 0,
-        "top_codes": [],
-        "nationalities": {
-          "Italia": 100
-        }
+        "top_codes": []
       },
       "month": {
         "users": 1,
@@ -453,10 +378,7 @@
             "location": "Rifugio Patascoss, Strada Statale 239 di Campiglio, Colarin, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
             "scans": 1
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
       },
       "year": {
         "users": 7,
@@ -487,14 +409,178 @@
             "location": "Miramonte, Strada Statale 239 di Campiglio, Colarin, Patascoss, Madonna di Campiglio, Pinzolo, Comunità delle Giudicarie, Trento, Trentino – Alto Adige/Südtirol, 38086, Italy",
             "scans": 3
           }
-        ],
-        "nationalities": {
-          "Italia": 100
-        }
+        ]
+      }
+    },
+    "Pula - Centro storico": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      },
+      "year": {
+        "users": 10,
+        "scans": 53,
+        "top_codes": [
+          {
+            "code": "QRXCUW23",
+            "location": "6, Vicolo di Piazza Chiesa, Pula, Cagliari, Sardinia, 09010, Italy",
+            "scans": 10
+          },
+          {
+            "code": "QR4KZOW1",
+            "location": "18, Via Piave, Pula, Cagliari, Sardinia, 09010, Italy",
+            "scans": 8
+          },
+          {
+            "code": "QRJO5F0F",
+            "location": "20, Via San Raimondo, Pula, Cagliari, Sardinia, 09010, Italy",
+            "scans": 7
+          },
+          {
+            "code": "QRPKULFH",
+            "location": "Via Tigellio, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 7
+          },
+          {
+            "code": "QRW6UR7A",
+            "location": "Viale Nora, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 7
+          }
+        ]
+      }
+    },
+    "Pula - Parco Santa Vittoria": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      },
+      "year": {
+        "users": 7,
+        "scans": 52,
+        "top_codes": [
+          {
+            "code": "QRCF3HLS",
+            "location": "Batteria antinave Boggio, Strada Comunale Su Guventeddu, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 6
+          },
+          {
+            "code": "QRH0MQFV",
+            "location": "Strada Comunale Su Guventeddu, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 6
+          },
+          {
+            "code": "QRJJ2CSN",
+            "location": "Strada Comunale Su Guventeddu, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 6
+          },
+          {
+            "code": "QRDOO3H1",
+            "location": "Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 5
+          },
+          {
+            "code": "QRGJXEKI",
+            "location": "Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 5
+          }
+        ]
+      }
+    },
+    "Rotondella": {
+      "week": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      },
+      "month": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      },
+      "year": {
+        "users": 0,
+        "scans": 0,
+        "top_codes": []
+      }
+    },
+    "Sardegna Ricerche - Foresta di Piscinamanna": {
+      "week": {
+        "users": 1,
+        "scans": 2,
+        "top_codes": [
+          {
+            "code": "QRMDTEQD",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRMGB6ZV",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 1
+          }
+        ]
+      },
+      "month": {
+        "users": 1,
+        "scans": 2,
+        "top_codes": [
+          {
+            "code": "QRMDTEQD",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 1
+          },
+          {
+            "code": "QRMGB6ZV",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 1
+          }
+        ]
+      },
+      "year": {
+        "users": 73,
+        "scans": 351,
+        "top_codes": [
+          {
+            "code": "QRMXX05X",
+            "location": "FabLab Sardegna Ricerche, Edificio 2, Via Pixina Manna, Pula, Cagliari, Sardinia, 09010, Italy",
+            "scans": 70
+          },
+          {
+            "code": "QRMDTEQD",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 66
+          },
+          {
+            "code": "QRMGB6ZV",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 51
+          },
+          {
+            "code": "QRMWNVJ7",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 42
+          },
+          {
+            "code": "QRJM04QT",
+            "location": "Via Pixina Manna, Pula, Cagliari, Sardinia, 09050, Italy",
+            "scans": 34
+          }
+        ]
       }
     }
   },
-  "updated_at": "2026-12-09T09:57:59.873Z",
   "global_nationalities": {
     "total_users": 336,
     "distribution": [
@@ -571,5 +657,6 @@
         "users": 1
       }
     ]
-  }
+  },
+  "updated_at": "2026-12-09T10:35:44.158Z"
 }
