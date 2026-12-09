@@ -494,5 +494,82 @@
       }
     }
   },
-  "updated_at": "2026-12-09T09:57:59.873Z"
+  "updated_at": "2026-12-09T09:57:59.873Z",
+  "global_nationalities": {
+    "total_users": 336,
+    "distribution": [
+      {
+        "nationality": "Italian",
+        "users": 179
+      },
+      {
+        "nationality": "Not specified",
+        "users": 133
+      },
+      {
+        "nationality": "France",
+        "users": 5
+      },
+      {
+        "nationality": "Poland",
+        "users": 3
+      },
+      {
+        "nationality": "Germany",
+        "users": 2
+      },
+      {
+        "nationality": "Sweden",
+        "users": 2
+      },
+      {
+        "nationality": "Brazil",
+        "users": 1
+      },
+      {
+        "nationality": "Canada",
+        "users": 1
+      },
+      {
+        "nationality": "China",
+        "users": 1
+      },
+      {
+        "nationality": "French",
+        "users": 1
+      },
+      {
+        "nationality": "Hong Kong",
+        "users": 1
+      },
+      {
+        "nationality": "Israel",
+        "users": 1
+      },
+      {
+        "nationality": "Netherlands",
+        "users": 1
+      },
+      {
+        "nationality": "Pakistan",
+        "users": 1
+      },
+      {
+        "nationality": "Russia",
+        "users": 1
+      },
+      {
+        "nationality": "Swedish",
+        "users": 1
+      },
+      {
+        "nationality": "Ukraine",
+        "users": 1
+      },
+      {
+        "nationality": "United Kingdom",
+        "users": 1
+      }
+    ]
+  }
 }
